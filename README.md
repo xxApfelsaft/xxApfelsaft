@@ -85,13 +85,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=xxApfelsaft&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
-
-###  Discord Activity
-
-[![ichschalteaus's Discord status](https://dsc-readme.tsuni.dev/api/user/769226732423086110?banner=https%3A%2F%2Fshare.purely.wtf%2Fu%2FtynQCT.jpg&theme=nitroLight&primaryColor=DC8ADD&accentColor=FFFFFF&width=512&font=sakura&effect=gradient&nameColor1=DC8ADD&nameColor2=D49CCE)](https://discord.com/users/769226732423086110)
-
-<br><br>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=110&section=footer" width="100%" alt="Footer Wave" />
